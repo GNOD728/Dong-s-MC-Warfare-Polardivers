@@ -1,0 +1,253 @@
+{
+  "entity.enderman.teleport": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/endermen/portal1",
+      "minecraft:mob/endermen/portal2",
+      "minecraft:mob/endermen/portal3"
+    ],
+    "subtitle": "subtitles.entity.enderman.teleport"
+  },
+  "item.chorus_fruit.teleport": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "entity.enderman.teleport",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.item.chorus_fruit.teleport"
+  },
+  "item.goat_horn.sound.0": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call0"
+    ],
+    "subtitle": "djzc.msg.attack_a"
+  },
+  "item.goat_horn.sound.1": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call1"
+    ],
+    "subtitle": "djzc.msg.attack_b"
+  },
+  "item.goat_horn.sound.2": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call2"
+    ],
+    "subtitle": "djzc.msg.attack_c"
+  },
+  "item.goat_horn.sound.3": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call3"
+    ],
+    "subtitle": "djzc.msg.attack_d"
+  },
+  "item.goat_horn.sound.4": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call4"
+    ],
+    "subtitle": "djzc.msg.defend_a"
+  },
+  "item.goat_horn.sound.5": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call5"
+    ],
+    "subtitle": "djzc.msg.defend_b"
+  },
+  "item.goat_horn.sound.6": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call6"
+    ],
+    "subtitle": "djzc.msg.defend_c"
+  },
+  "item.goat_horn.sound.7": {
+    "replace": true,
+    "sounds": [
+      "minecraft:item/goat_horn/call7"
+    ],
+    "subtitle": "djzc.msg.defend_d"
+  },
+  "entity.ender_dragon.growl": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/enderdragon/growl1",
+      "minecraft:mob/enderdragon/growl2",
+      "minecraft:mob/enderdragon/growl3",
+      "minecraft:mob/enderdragon/growl4"
+    ],
+    "subtitle": "djzc.msg.system"
+  },
+  "entity.player.levelup": {
+    "replace": true,
+    "sounds": [
+      "minecraft:random/levelup"
+    ],
+    "subtitle": "djzc.msg.system"
+  },
+  "entity.zombie.ambient": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/zombie/say1",
+      "minecraft:mob/zombie/say2",
+      "minecraft:mob/zombie/say3"
+    ],
+    "subtitle": "djzc.type_bzb"
+  },
+  "music_disc.relic": {
+    "replace": true,
+    "sounds": [
+      "minecraft:records/relic"
+    ]
+  },
+  "music_disc.wait": {
+    "replace": true,
+    "sounds": [
+      "minecraft:records/wait"
+    ]
+  },
+  "music_disc.blocks": {
+    "replace": true,
+    "sounds": [
+      "minecraft:records/blocks"
+    ]
+  },
+  "music.dragon": {
+    "replace": true,
+    "sounds": [
+      "minecraft:music/game/end/boss"
+    ]
+  },
+  "entity.wither.death": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/wither/death"
+    ],
+    "subtitle": "djzc.msg.system"
+  },
+  "entity.cat.purreow": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/cat/purreow1",
+      "minecraft:mob/cat/purreow2"
+    ],
+    "subtitle": "djzc.msg.ciallo"
+  },
+  "entity.piglin.angry": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin/angry1",
+      "minecraft:mob/piglin/angry2"
+    ],
+    "subtitle": "djzc.msg.oppose"
+  },
+  "entity.piglin.jealous": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin/jealous1",
+      "minecraft:mob/piglin/jealous2",
+      "minecraft:mob/piglin/jealous3",
+      "minecraft:mob/piglin/jealous4",
+      "minecraft:mob/piglin/jealous5"
+    ],
+    "subtitle": "djzc.msg.allow"
+  },
+  "entity.piglin.ambient": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin/idle1"
+    ],
+    "subtitle": "djzc.msg.rush"
+  },
+  "entity.piglin.admiring_item": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin/admire1"
+    ],
+    "subtitle": "djzc.msg.retreat"
+  },
+  "entity.piglin.celebrate": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/piglin/celebrate1",
+        "type": "file"
+      },
+      {
+        "name": "minecraft:mob/piglin/celebrate2",
+        "type": "file"
+      },
+      {
+        "name": "minecraft:mob/piglin/celebrate3",
+        "type": "file"
+      }
+    ],
+    "subtitle": "djzc.msg.enemy"
+  },
+  "entity.piglin.retreat": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin/retreat1",
+      "minecraft:mob/piglin/retreat2"
+    ],
+    "subtitle": "djzc.msg.sos"
+  },
+  "entity.piglin.converted_to_zombified": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin/converted1"
+    ],
+    "subtitle": "djzc.msg.cover"
+  },
+  "entity.piglin_brute.angry": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin_brute/angry1",
+      "minecraft:mob/piglin_brute/angry2",
+      "minecraft:mob/piglin_brute/angry3",
+      "minecraft:mob/piglin_brute/angry4",
+      "minecraft:mob/piglin_brute/angry5"
+    ],
+    "subtitle": "djzc.msg.system"
+  },
+  "entity.piglin_brute.death": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/piglin_brute/death1",
+      "minecraft:mob/piglin_brute/death2",
+      "minecraft:mob/piglin_brute/death3"
+    ],
+    "subtitle": "djzc.msg.system"
+  },
+  "music_disc.chirp": {
+    "replace": true,
+    "sounds": [
+      "minecraft:records/chirp"
+    ]
+  },
+  "music_disc.pigstep": {
+    "replace": true,
+    "sounds": [
+      "minecraft:records/pigstep"
+    ]
+  },
+  "music_disc.strad": {
+    "replace": true,
+    "sounds": [
+      "minecraft:records/strad"
+    ]
+  },
+  "entity.ender_dragon.death": {
+    "replace": true,
+    "sounds": [
+      "minecraft:mob/enderdragon/end"
+    ],
+    "subtitle": "subtitles.entity.ender_dragon.death"
+  }
+}
