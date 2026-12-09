@@ -1,0 +1,5 @@
+- 默认使用中文作为CoT语言和回复语言
+- 未经用户明确要求，不得改动README和CHANGELOG
+- 中文描述性文本中，中文字符与英文字母、阿拉伯数字或英文缩写之间不加空格
+- 未经用户明确要求，有疑问直接AskUser，进行人在回路的思考
+- 查阅Minecraft Wiki时，优先使用https://zh.minecraft.wiki/
