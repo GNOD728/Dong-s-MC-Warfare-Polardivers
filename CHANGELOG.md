@@ -49,3 +49,16 @@ release——2026/12/
 - 处理了因为**不小心**导致的Git历史错乱的问题
 - 补写了更新日志
 - 加入了AGENTS.md
+
+### 0.1-1210-by-Hy4/CE_PT
+
+该日志由Hy4 flash生成
+
+- 将sounds.json及其附属音效从赛扬的冬季战场v1.0.4时代的`minecraft:`命名空间与生物路径，升级到v1.0.7的`djzc444:`命名空间与语义路径
+- 通过SHA-256哈希比对去重：原64条音效中有57条与v1.0.7字节完全一致，予以删除，改由叠放的基础包提供
+- 保留7条极地潜兵独有音效并迁入`assets/djzc444/sounds/`：末影龙死亡音效由`mob/enderdragon/end.ogg`重命名为`msg/game/win.ogg`，与v1.0.7的`msg/game/falied`（失败）对应，作为胜利提示音；另有6张唱片（`records/blocks`、`chirp`、`pigstep`、`relic`、`strad`、`wait`），保留极地潜兵自有音频以覆盖基础包
+- 依据数据包`djzc444`中`game/end_ct`、`game/end_t`的调用确认`entity.ender_dragon.death`为胜利方音效、`entity.wither.death`为失败方音效，据此确定重命名方案
+- 移除与v1.0.7同哈希的`lang/zh_cn.json`及旗帜盾牌flower、globe共4张纹理，本包进一步精简为纯增量补丁
+
+#### BUG修复
+- 对sounds.json去重：事件由32个精简至7个，删除全部指向基础包音效的重复事件定义，仅保留引用本包独有音效的事件，防止其他包的改动被replace掉
